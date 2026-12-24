@@ -1,0 +1,37 @@
+name: Update US Stock Quotes
+
+on:
+  schedule:
+    # 週一至週五 UTC 22:00（約為美股收盤後、阿德雷德夏令時間週二至週六上午 08:30）
+    - cron: '0 22 * * 1-5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-quotes:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch latest 180-day daily quotes
+        run: python3 scripts/fetch_quotes.py
+
+      - name: Commit and push updated quotes.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/quotes.json
+          if git diff --cached --quiet; then
+            echo "No changes in data/quotes.json"
+          else
+            git commit -m "chore: update quotes.json ($(date -u '+%Y-%m-%d %H:%M UTC'))"
+            git push
+          fi
