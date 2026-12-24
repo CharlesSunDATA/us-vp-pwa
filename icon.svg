@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#161b26"/>
+      <stop offset="100%" stop-color="#0b0e14"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f5c518"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="96" fill="none" stroke="#263044" stroke-width="4"/>
+
+  <!-- Subtle horizontal grid -->
+  <line x1="76" y1="150" x2="436" y2="150" stroke="#232b3b" stroke-width="2" stroke-dasharray="8 8"/>
+  <line x1="76" y1="256" x2="436" y2="256" stroke="#f5c518" stroke-opacity="0.35" stroke-width="2.5" stroke-dasharray="10 8"/>
+  <line x1="76" y1="362" x2="436" y2="362" stroke="#232b3b" stroke-width="2" stroke-dasharray="8 8"/>
+
+  <!-- Left candlesticks -->
+  <!-- Red candle 1 -->
+  <line x1="112" y1="128" x2="112" y2="252" stroke="#f04b5a" stroke-width="6" stroke-linecap="round"/>
+  <rect x="96" y="152" width="32" height="72" rx="6" fill="#f04b5a"/>
+  <!-- Red candle 2 -->
+  <line x1="168" y1="186" x2="168" y2="328" stroke="#f04b5a" stroke-width="6" stroke-linecap="round"/>
+  <rect x="152" y="210" width="32" height="90" rx="6" fill="#f04b5a"/>
+  <!-- Green candle 3 -->
+  <line x1="224" y1="242" x2="224" y2="386" stroke="#26b877" stroke-width="6" stroke-linecap="round"/>
+  <rect x="208" y="274" width="32" height="84" rx="6" fill="#26b877"/>
+  <!-- Green candle 4 -->
+  <line x1="280" y1="192" x2="280" y2="322" stroke="#26b877" stroke-width="6" stroke-linecap="round"/>
+  <rect x="264" y="220" width="32" height="72" rx="6" fill="#26b877"/>
+
+  <!-- Right Volume Profile histogram -->
+  <rect x="330" y="114" width="44" height="22" rx="6" fill="#363e4d"/>
+  <rect x="330" y="146" width="70" height="22" rx="6" fill="#3f7ca1"/>
+  <rect x="330" y="178" width="90" height="22" rx="6" fill="#3f7ca1"/>
+  <rect x="330" y="210" width="106" height="22" rx="6" fill="#3f7ca1"/>
+  <!-- POC Golden Bar -->
+  <rect x="330" y="242" width="122" height="28" rx="7" fill="url(#gold)"/>
+  <rect x="330" y="280" width="98" height="22" rx="6" fill="#3f7ca1"/>
+  <rect x="330" y="312" width="76" height="22" rx="6" fill="#3f7ca1"/>
+  <rect x="330" y="344" width="54" height="22" rx="6" fill="#363e4d"/>
+  <rect x="330" y="376" width="36" height="22" rx="6" fill="#363e4d"/>
+</svg>
